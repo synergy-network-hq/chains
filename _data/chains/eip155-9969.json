@@ -1,7 +1,10 @@
 {
   "name": "Synergy Testnet",
   "chain": "SNRG",
-  "rpc": [],
+  "rpc": [
+    "https://testnet-evm-rpc1.synergy-network.io/rpc/evm",
+    "https://testnet-evm-rpc2.synergy-network.io/rpc/evm"
+  ],
   "faucets": [],
   "nativeCurrency": {
     "name": "Testnet Synergy Coin",
